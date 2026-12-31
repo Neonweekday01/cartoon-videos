@@ -7,7 +7,7 @@
 | 3 | 30 Dec 2026 | The lift button | the-lift-button.mp4 | by hand | ~700 | 216 / 2 / 2.8% | 468 | slow opening, 36% left after 3 s |
 | 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | 201 / 10 / 6.8% | 1,344 | first town story. Twist: a copy of Leo takes his place |
 | - | made 31 Dec 2026 | In this town, we live down a wishing well | we-live-down-a-wishing-well.mp4 | NOT POSTED: finished spare, use it if a new video fails its checks | 1061 | - | - | Impossible place. A girl wishes for a little brother, so Sam is sent up the rope; Mum has packed his bag. |
-| 5 | 31 Dec 2026 | In this town, whatever your key opens is yours | the-key-that-opened-nothing.mp4 | scheduled 18:30, TikTok + YouTube | 743 + 150 music | new | new | FIRST POWER-MOMENT VIDEO. Leo's bent key opens nothing; Sam knocks back on the giant door; the thing laughs, sees the key, steps back; one word: Lock. Open question for Part 2: Leo is on the wrong side, with hundreds of other bent keys on the floor |
+| 5 | 31 Dec 2026 | In this town, whatever your key opens is yours | the-key-beast.mp4 | scheduled 18:30, TikTok + YouTube | 743 + 150 music | new | new | FIRST POWER-MOMENT VIDEO. Leo's bent key opens nothing; Sam knocks back on the giant door; a sculpted horned beast (not blocky, Adam asked for this) laughs, sees the key, steps back; one word: Lock. Open question for Part 2: Leo is on the wrong side, with hundreds of other bent keys on the floor |
 
 ## Scoreboard
 
