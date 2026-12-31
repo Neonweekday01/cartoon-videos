@@ -8,3 +8,11 @@
 | 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | new | new | first town story. Twist: a copy of Leo takes his place |
 
 ## Setup checks
+
+- 31 Dec 2026 08:13 - 1. GitHub repo: PASS
+- 31 Dec 2026 08:13 - 2. Skill in-this-town: FAIL
+- 31 Dec 2026 08:13 - 3. ElevenLabs: PASS, 33035 credits left
+- 31 Dec 2026 08:13 - 4. Metricool: PASS
+- 31 Dec 2026 08:13 - 5. ElevenLabs downloads: PASS
+- 31 Dec 2026 08:13 - 6. Video tools: PASS
+- 31 Dec 2026 08:13 - 7. No approval waits: PASS
