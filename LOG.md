@@ -38,3 +38,4 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
   - Lesson: the town format beats the lift story. People who pass 30 s mostly stay to 60 s, so the first 7 seconds are the weak spot: a new, surprising picture every 1 to 1.5 s until 0:07, and the danger or the stakes said by 0:05. No comments or shares yet.
 - Places used so far (do not repeat): rooftops, wishing well (not posted), town of keys with the giant door.
 - Hidden blue door: video 5, shut, in the zoo shot, bottom right.
+- 31 Dec 2026, from Adam: people stay blocky, but monsters must never be blocky. They must look like real beasts: smooth muscle, fur, horns, claws, teeth. If the kit has no beast.js, choose a story whose danger is not a creature (a storm, a machine, a flood, the sky) and ask him to save the newest kit.
