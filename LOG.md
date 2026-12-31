@@ -4,8 +4,8 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | 28 Dec 2026 | London's first traffic light | - | hidden | - | 210 / 4 / 1.6% | - | fact video, old style |
 | 2 | 29 Dec 2026 | Bubble wrap was meant for walls | - | hidden | - | 422 / 20 / 12.1% | 738 | fact video, old style |
-| 3 | 30 Dec 2026 | The lift button | the-lift-button.mp4 | by hand | ~700 | 93 / 1 / 2.3% | 344 | slow opening, 36% left after 3 s |
-| 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | new | new | first town story. Twist: a copy of Leo takes his place |
+| 3 | 30 Dec 2026 | The lift button | the-lift-button.mp4 | by hand | ~700 | 216 / 2 / 2.8% | 468 | slow opening, 36% left after 3 s |
+| 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | 201 / 10 / 6.8% | 1,344 | first town story. Twist: a copy of Leo takes his place |
 | 5 | 31 Dec 2026 | In this town, we live down a wishing well | we-live-down-a-wishing-well.mp4 | scheduled 18:30, TikTok + YouTube | 1061 | new | new | First impossible-place story. Twists used: town grants wishes by hand; a girl wishes for a little brother, so Sam is sent up the rope; Mum has packed his bag; third coat peg = an earlier child. Search: other 'one wish' town videos exist (birthday, one per family, demon), none found with a town down a well, but the text of those videos could not be read, so not proof |
 
 ## Setup checks
@@ -21,4 +21,8 @@
 ## Notes
 
 - 31 Dec 2026: Metricool showed no numbers yet for videos 3 and 4 and no new YouTube views, so those cells are unchanged. Check again next run.
+- 31 Dec 2026, 14:30, read by hand from TikTok Studio and YouTube Studio:
+  - Rooftop, TikTok: average watch 20.5 s; still watching 57% at 3 s, 33% at 7 s, 16% at 30 s, 14% at 60 s. YouTube: 33 likes, +3 subscribers, average watch 0:59, 72.1% stayed to watch.
+  - Lift, TikTok: average watch 9.6 s. YouTube: 8 likes, average watch 0:41, 37.9% stayed to watch.
+  - Lesson: the town format beats the lift story. People who pass 30 s mostly stay to 60 s, so the first 7 seconds are the weak spot: a new, surprising picture every 1 to 1.5 s until 0:07, and the danger or the stakes said by 0:05. No comments or shares yet.
 - Places used so far (do not repeat): rooftops, wishing well.
