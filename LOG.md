@@ -8,6 +8,16 @@
 | 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | 201 / 10 / 6.8% | 1,344 | first town story. Twist: a copy of Leo takes his place |
 | 5 | 31 Dec 2026 | In this town, we live down a wishing well | we-live-down-a-wishing-well.mp4 | scheduled 18:30, TikTok + YouTube | 1061 | new | new | First impossible-place story. Twists used: town grants wishes by hand; a girl wishes for a little brother, so Sam is sent up the rope; Mum has packed his bag; third coat peg = an earlier child. Search: other 'one wish' town videos exist (birthday, one per family, demon), none found with a town down a well, but the text of those videos could not be read, so not proof |
 
+## Scoreboard
+
+Goal by 30 June 2027: TikTok 10,000 followers and 100,000 views in the last 30 days. YouTube 1,000 subscribers.
+First checkpoint 14 January 2027: average 1,000 TikTok views a video, one video past 10,000 views, 1 follower per 200 views.
+TikTok views = sum of all posts made in the last 30 days. YouTube views = all Shorts, including private ones.
+
+| Date (UK) | TikTok followers | TikTok views, 30 days | YouTube subscribers | YouTube views, total | Days left |
+|---|---|---|---|---|---|
+| 31 Dec 2026 15:00 (start) | 2 | 1,050 | 4 | 2,589 | 181 |
+
 ## Setup checks
 
 - 31 Dec 2026 08:13 - 1. GitHub repo: PASS
