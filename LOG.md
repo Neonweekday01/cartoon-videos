@@ -19,6 +19,7 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 | Date (UK) | TikTok followers | TikTok views, 30 days | YouTube subscribers | YouTube views, total | Days left |
 |---|---|---|---|---|---|
 | 31 Dec 2026 15:00 (start) | 2 | 1,050 | 4 | 2,589 | 181 |
+| 1 Jan 2027 11:30 | 2 | not readable (Chrome offline) | 9 | about 3,850 (public page, rounded) | 180 |
 
 ## Setup checks
 
@@ -48,3 +49,4 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 - To vary next time: videos 5 and 6 both have "the worst object is secretly the best one". The next reveal should work differently.
 - The installed skill has no power.mp3, beast.js or "power moment" section. The power music was read free from ElevenLabs, and the danger was a machine, not a creature.
 - Theme music stops for half a second at 0:01 and 1.6 s at 0:30, because the music stops in the story.
+- 1 Jan 2027, voice credits: video 6 cost 1 credit per letter (1,712 for 1,712), video 5 cost half that (743 for 1,485). Same voice and model; reason not known. 29,534 left until 28 Jan, about 17 videos at this rate. Note the cost of each video in the log.
