@@ -7,7 +7,8 @@
 | 3 | 30 Dec 2026 | The lift button | the-lift-button.mp4 | by hand | ~700 | 216 / 2 / 2.8% | 468 | slow opening, 36% left after 3 s |
 | 4 | 30 Dec 2026 | In this town, everyone sleeps on the roof | everyone-sleeps-on-the-roof.mp4 | by hand | 1053 | 201 / 10 / 6.8% | 1,344 | first town story. Twist: a copy of Leo takes his place |
 | - | made 31 Dec 2026 | In this town, we live down a wishing well | we-live-down-a-wishing-well.mp4 | NOT POSTED: finished spare, use it if a new video fails its checks | 1061 | - | - | Impossible place. A girl wishes for a little brother, so Sam is sent up the rope; Mum has packed his bag. |
-| 5 | 31 Dec 2026 | In this town, whatever your key opens is yours | the-key-beast.mp4 | scheduled 18:30, TikTok + YouTube | 743 + 150 music | new | new | FIRST POWER-MOMENT VIDEO. Leo's bent key opens nothing; Sam knocks back on the giant door; a sculpted horned beast (not blocky, Adam asked for this) laughs, sees the key, steps back; one word: Lock. Open question for Part 2: Leo is on the wrong side, with hundreds of other bent keys on the floor |
+| 5 | 31 Dec 2026 | In this town, whatever your key opens is yours | the-key-beast.mp4 | posted 31 Dec 18:30, TikTok + YouTube (both published) | 743 + 150 music | not in Metricool yet | not in Metricool yet | FIRST POWER-MOMENT VIDEO. Leo's bent key opens nothing; Sam knocks back on the giant door; a sculpted horned beast (not blocky, Adam asked for this) laughs, sees the key, steps back; one word: Lock. Open question for Part 2: Leo is on the wrong side, with hundreds of other bent keys on the floor |
+| 6 | 1 Jan 2027 | In this town, whatever you sit on is your life | whatever-you-sit-on.mp4 | scheduled 18:30, TikTok + YouTube | 1712 + 165 word timings | new | new | A town on a giant record at sea, with a gramophone horn. Musical chairs: the chair you land on is your life. Leo gets a wobbly stool; Sam runs on with his coat; the Needle (a machine with a lit-up grin) laughs, sees the music note under the stool, backs away. It is the player's stool. One word: Play. Power: music (neon piano, towers of light, disco-ball moon, giant Leo of light, Needle stopped on one finger). Last line: an old man under the record stands up for the first time in a hundred years |
 
 ## Scoreboard
 
@@ -39,3 +40,11 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 - Places used so far (do not repeat): rooftops, wishing well (not posted), town of keys with the giant door.
 - Hidden blue door: video 5, shut, in the zoo shot, bottom right.
 - 31 Dec 2026, from Adam: people stay blocky, but monsters must never be blocky. They must look like real beasts: smooth muscle, fur, horns, claws, teeth. If the kit has no beast.js, choose a story whose danger is not a creature (a storm, a machine, a flood, the sky) and ask him to save the newest kit.
+- 1 Jan 2027: Metricool still gives no view numbers for videos 3, 4 and 5, so nothing new to learn from today. Results columns unchanged.
+- Places used: add the town on a giant record (video 6). Musical chairs is now used, so "One Chair Too Many" would feel too similar: leave it for at least two weeks or drop it.
+- Hidden blue door: video 6, open a crack (about 20 degrees) with warm light, standing on the record at 0:53 (top left, behind Sam) and 0:79 (left, in front of the crowd). Next time: open a little more.
+- Open question for a Part 2 of video 6: how does Leo get off the stool, and where has the old man gone? Clue planted at 0:24: nobody knows who plays the music.
+- Ideas checked 1 Jan: giant record + chairs (made), a lollipop lady's stick that stops anything, a Christmas cracker that decides what you get. Web searches found no close match, but they do not show TikTok well, so that is not proof.
+- To vary next time: videos 5 and 6 both have "the worst object is secretly the best one". The next reveal should work differently.
+- The installed skill has no power.mp3, beast.js or "power moment" section. The power music was read free from ElevenLabs, and the danger was a machine, not a creature.
+- Theme music stops for half a second at 0:01 and 1.6 s at 0:30, because the music stops in the story.
