@@ -42,7 +42,7 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 - 31 Dec 2026, from Adam: people stay blocky, but monsters must never be blocky. They must look like real beasts: smooth muscle, fur, horns, claws, teeth. If the kit has no beast.js, choose a story whose danger is not a creature (a storm, a machine, a flood, the sky) and ask him to save the newest kit.
 - 1 Jan 2027: Metricool still gives no view numbers for videos 3, 4 and 5, so nothing new to learn from today. Results columns unchanged.
 - Places used: add the town on a giant record (video 6). Musical chairs is now used, so "One Chair Too Many" would feel too similar: leave it for at least two weeks or drop it.
-- Hidden blue door: video 6, open a crack (about 20 degrees) with warm light, standing on the record at 0:53 (top left, behind Sam) and 0:79 (left, in front of the crowd). Next time: open a little more.
+- Hidden blue door: video 6, open a crack (about 20 degrees) with warm light, standing on the record at 0:53 (top left, behind Sam) and 1:19 (left, in front of the crowd). Next time: open a little more.
 - Open question for a Part 2 of video 6: how does Leo get off the stool, and where has the old man gone? Clue planted at 0:24: nobody knows who plays the music.
 - Ideas checked 1 Jan: giant record + chairs (made), a lollipop lady's stick that stops anything, a Christmas cracker that decides what you get. Web searches found no close match, but they do not show TikTok well, so that is not proof.
 - To vary next time: videos 5 and 6 both have "the worst object is secretly the best one". The next reveal should work differently.
