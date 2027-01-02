@@ -21,7 +21,7 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 |---|---|---|---|---|---|
 | 31 Dec 2026 15:00 (start) | 2 | 1,050 | 4 | 2,589 | 181 |
 | 1 Jan 2027 11:30 | 2 | 1,254 | 9 | about 4,000 | 180 |
-| 2 Jan 2027 11:30 | 2 | not readable (Chrome offline) | 11 | about 4,950 (public page, rounded) | 179 |
+| 2 Jan 2027 12:00 | 2 | 1,423 | 11 | about 4,950 (public page, rounded) | 179 |
 
 ## Setup checks
 
@@ -69,3 +69,9 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 - Ideas checked 2 Jan, 20 written. Top three: last-time bell 9.2 (made), 'in a minute' makes the person who asked wait frozen on the spot 8.3 (free to use), the kettle boils when someone is thinking of you (not chosen). Searches: other 'in this town' bell videos exist, but the ones found are about bad luck, hiding your face, a 3 AM school bell and forgotten people, not last times. Nothing useful found for the other two. Web searches do not show TikTok well, so this is not proof.
 - Hidden blue door: skipped in video 7. Caption tags were changed from #scarystory #creepy to #mum #family because this story is not scary.
 - Voice credits: 1,430 letters cost 1,430. 26,652 left on 2 Jan, just after the recording.
+- STUDY OF REAL HITS, 2 Jan 2027 (scripts read in full on TikTok; learn the shape, never reuse their rules, scenes or lines). Two shapes win:
+  A. UNFAIR, THEN A SECRET (8.2M views, in three parts): the hero gets the worst thing in front of everybody, finds out alone that it is the best, and HIDES it while people keep mocking him. Viewers stay because they want the others to find out. It stops before they do: Part 2.
+  B. THE TWIST THAT CHANGES EVERYTHING (5.2M and 1.7M twice): a funny first half with small odd details that seem like jokes, then one fact that gives every one of them a new meaning. High stakes. Made to be watched twice.
+  What both have and we lack: an unfairness or a mystery by 0:20, stakes that matter, a reason to stay that grows, and something held back until the last 20 seconds. The first 7 seconds show three or four different results of the rule, not one.
+  Warning: a video from the same account with the same shape B got only 63K. Shape helps, it does not guarantee.
+- Musical chairs on TikTok after 17 hours: 168 views, 13 likes, 0 shares, average 20.7 s, 5.2% watched it all.
