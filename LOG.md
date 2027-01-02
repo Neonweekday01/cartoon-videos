@@ -21,6 +21,7 @@ TikTok views = sum of all posts made in the last 30 days. YouTube views = all Sh
 |---|---|---|---|---|---|
 | 31 Dec 2026 15:00 (start) | 2 | 1,050 | 4 | 2,589 | 181 |
 | 1 Jan 2027 11:30 | 2 | 1,254 | 9 | about 4,000 | 180 |
+| 2 Jan 2027 11:30 | 2 | not readable (Chrome offline) | 11 | about 4,950 (public page, rounded) | 179 |
 
 ## Setup checks
 
